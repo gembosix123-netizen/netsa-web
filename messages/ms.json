@@ -1,0 +1,28 @@
+{
+  "Common": {
+    "followUs": "Ikuti kami",
+    "letsTalk": "Jom sembang",
+    "editor": {
+      "unlockTitle": "Akses editor",
+      "password": "Kata laluan",
+      "unlock": "Buka",
+      "cancel": "Batal",
+      "exit": "Keluar editor",
+      "export": "Eksport JSON",
+      "import": "Import JSON",
+      "preview": "Pratonton",
+      "tabs": {
+        "general": "Umum & SEO",
+        "nav": "Nav & CTA",
+        "hero": "Hero",
+        "portfolio": "Portfolio",
+        "founder": "Pengasas",
+        "footer": "Footer",
+        "social": "Sosial"
+      },
+      "errors": {
+        "editorDisabled": "Editor dilumpuhkan: cipta fail .env.local dan tetapkan SITE_EDITOR_PASSWORD (rujuk .env.example)."
+      }
+    }
+  }
+}

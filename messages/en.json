@@ -1,0 +1,28 @@
+{
+  "Common": {
+    "followUs": "Follow us",
+    "letsTalk": "Let's talk",
+    "editor": {
+      "unlockTitle": "Editor access",
+      "password": "Password",
+      "unlock": "Unlock",
+      "cancel": "Cancel",
+      "exit": "Exit editor",
+      "export": "Export JSON",
+      "import": "Import JSON",
+      "preview": "Preview",
+      "tabs": {
+        "general": "General & SEO",
+        "nav": "Nav & CTA",
+        "hero": "Hero",
+        "portfolio": "Portfolio",
+        "founder": "Founder",
+        "footer": "Footer",
+        "social": "Social"
+      },
+      "errors": {
+        "editorDisabled": "Editor is disabled: create .env.local and set SITE_EDITOR_PASSWORD (see .env.example)."
+      }
+    }
+  }
+}

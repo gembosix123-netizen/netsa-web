@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Deep dark base + OKLCH accents (emerald / sage / gold) */
+:root {
+  --bg: #020617;
+  --fg: oklch(0.98 0.01 160);
+  --muted: oklch(0.78 0.02 200);
+  --accent: oklch(0.84 0.14 165);
+  --accent-2: oklch(0.72 0.18 165);
+  --gold: oklch(0.78 0.12 85);
+  --sage: oklch(0.42 0.08 155);
+  --ring: oklch(0.84 0.14 165 / 0.35);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-gold: var(--gold);
+  --color-sage: var(--sage);
+  --font-sans: var(--font-outfit);
+  --font-heading: var(--font-syne);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-outfit), system-ui, sans-serif;
+}
+
+/* Subtle film grain on glass (SVG noise) */
+.noise-overlay {
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+@keyframes shimmer-slide {
+  0% {
+    transform: translateX(-120%);
+  }
+  100% {
+    transform: translateX(120%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer-slide 2.4s ease-in-out infinite;
+}
