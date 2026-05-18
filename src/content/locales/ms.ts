@@ -71,8 +71,8 @@ export const siteContentMs: SiteContent = {
     bio: "Membina produk digital yang tahan lasak, cantik, dan bermakna untuk Sabah dan rantau ini.",
     githubLabel: "GitHub",
     githubHref: "https://github.com/gembosix123-netizen",
-    portfolioLabel: "LinkedIn",
-    portfolioHref: "https://www.linkedin.com/in/allan-andan",
+    portfolioLabel: "Portfolio induk",
+    portfolioHref: "https://port-folio-2-0-iota.vercel.app",
   },
   testimonials: {
     title: "Apa kata pelanggan kami",
