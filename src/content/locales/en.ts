@@ -70,37 +70,29 @@ export const siteContentEn: SiteContent = {
     subtitle: "Full-Stack Engineer | GAIA Alumnus (Cohort 2)",
     bio: "Building resilient, beautiful digital products for Sabah and the region.",
     githubLabel: "GitHub",
-    githubHref: "https://github.com",
-    portfolioLabel: "Master portfolio",
-    portfolioHref: "https://example.com",
+    githubHref: "https://github.com/gembosix123-netizen",
+    portfolioLabel: "LinkedIn",
+    portfolioHref: "https://www.linkedin.com/in/allan-andan",
   },
   testimonials: {
     title: "What our clients say",
-    subtitle: "Trusted by businesses across Sabah and beyond.",
+    subtitle: "Trusted by businesses across Sabah.",
     items: [
       {
         id: "t1",
-        name: "Ahmad Razak",
-        role: "Director",
-        company: "SAYS Enterprise",
+        name: "Puan Pausia",
+        role: "Co-Founder",
+        company: "Yanong's",
         quote:
-          "NETSA delivered our sales & audit system on time with exceptional quality. Their attention to detail and understanding of our business needs made the entire process smooth.",
+          "NETSA delivered the SAYS Enterprise system with excellent quality. Their understanding of our business operations and attention to detail made the project a success.",
       },
       {
         id: "t2",
-        name: "Siti Nurhaliza",
-        role: "Secretary General",
-        company: "PUSH Sabah",
+        name: "Puan Jessie",
+        role: "Chairperson",
+        company: "Persatuan Usahawan Sabah (PUSH)",
         quote:
-          "The membership portal they built for our association is exactly what we needed. Professional, responsive, and easy to manage.",
-      },
-      {
-        id: "t3",
-        name: "David Lim",
-        role: "CEO",
-        company: "Borneo Stay",
-        quote:
-          "Outstanding work on our booking platform. The modern design and seamless user experience have significantly improved our online presence.",
+          "The membership portal they built for PUSH is exactly what our association needed. Professional, responsive, and easy for our members to use.",
       },
     ],
   },
@@ -118,14 +110,15 @@ export const siteContentEn: SiteContent = {
     submitLabel: "Send Message",
     successMessage:
       "Thank you! Your message has been sent. We'll get back to you soon.",
-    phone: "+6088-123456",
-    email: "hello@netsa.my",
-    address: "Kota Kinabalu, Sabah, Malaysia",
+    phone: "011-1207 6533",
+    email: "netsatechdigital@gmail.com",
+    address:
+      "Lot 13, Pusat Inkubator Perniagaan, SQ1, Tingkat 2, Wisma SEDCO, 88000 Kota Kinabalu, Sabah",
     addressLabel: "Our office",
     phoneLabel: "Phone",
     emailContactLabel: "Email",
     whatsappLabel: "WhatsApp",
-    whatsappNumber: "60881234567",
+    whatsappNumber: "601112076533",
   },
   faq: {
     title: "Frequently asked questions",
@@ -188,8 +181,10 @@ export const siteContentEn: SiteContent = {
   social: {
     label: "Follow us",
     links: [
-      { label: "LinkedIn", href: "https://linkedin.com" },
-      { label: "Instagram", href: "https://instagram.com" },
+      {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/allan-andan",
+      },
     ],
   },
   seo: {

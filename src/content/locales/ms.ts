@@ -70,37 +70,29 @@ export const siteContentMs: SiteContent = {
     subtitle: "Full-Stack Engineer | Alumni GAIA Kohort 2",
     bio: "Membina produk digital yang tahan lasak, cantik, dan bermakna untuk Sabah dan rantau ini.",
     githubLabel: "GitHub",
-    githubHref: "https://github.com",
-    portfolioLabel: "Portfolio induk",
-    portfolioHref: "https://example.com",
+    githubHref: "https://github.com/gembosix123-netizen",
+    portfolioLabel: "LinkedIn",
+    portfolioHref: "https://www.linkedin.com/in/allan-andan",
   },
   testimonials: {
     title: "Apa kata pelanggan kami",
-    subtitle: "Dipercayai oleh perniagaan di seluruh Sabah dan seterusnya.",
+    subtitle: "Dipercayai oleh perniagaan di seluruh Sabah.",
     items: [
       {
         id: "t1",
-        name: "Ahmad Razak",
-        role: "Pengarah",
-        company: "SAYS Enterprise",
+        name: "Puan Pausia",
+        role: "Pengasas Bersama",
+        company: "Yanong's",
         quote:
-          "NETSA menyiapkan sistem jualan & audit kami tepat pada masanya dengan kualiti yang luar biasa. Perhatian mereka terhadap detail dan pemahaman keperluan perniagaan kami menjadikan keseluruhan proses lancar.",
+          "NETSA menyiapkan sistem SAYS Enterprise dengan kualiti yang cemerlang. Pemahaman mereka terhadap operasi perniagaan kami dan perhatian terhadap detail menjadikan projek ini berjaya.",
       },
       {
         id: "t2",
-        name: "Siti Nurhaliza",
-        role: "Setiausaha Agung",
-        company: "PUSH Sabah",
+        name: "Puan Jessie",
+        role: "Pengerusi",
+        company: "Persatuan Usahawan Sabah (PUSH)",
         quote:
-          "Portal keahlian yang mereka bina untuk persatuan kami memang tepat seperti yang kami perlukan. Profesional, responsif, dan mudah diuruskan.",
-      },
-      {
-        id: "t3",
-        name: "David Lim",
-        role: "Ketua Pegawai Eksekutif",
-        company: "Borneo Stay",
-        quote:
-          "Kerja yang cemerlang pada platform tempahan kami. Reka bentuk moden dan pengalaman pengguna yang lancar telah meningkatkan kehadiran dalam talian kami dengan ketara.",
+          "Portal keahlian yang mereka bina untuk PUSH memang tepat seperti yang persatuan kami perlukan. Profesional, responsif, dan mudah digunakan oleh ahli kami.",
       },
     ],
   },
@@ -118,14 +110,15 @@ export const siteContentMs: SiteContent = {
     submitLabel: "Hantar Mesej",
     successMessage:
       "Terima kasih! Mesej anda telah dihantar. Kami akan menghubungi anda segera.",
-    phone: "+6088-123456",
-    email: "hello@netsa.my",
-    address: "Kota Kinabalu, Sabah, Malaysia",
+    phone: "011-1207 6533",
+    email: "netsatechdigital@gmail.com",
+    address:
+      "Lot 13, Pusat Inkubator Perniagaan, SQ1, Tingkat 2, Wisma SEDCO, 88000 Kota Kinabalu, Sabah",
     addressLabel: "Pejabat kami",
     phoneLabel: "Telefon",
     emailContactLabel: "Emel",
     whatsappLabel: "WhatsApp",
-    whatsappNumber: "60881234567",
+    whatsappNumber: "601112076533",
   },
   faq: {
     title: "Soalan lazim",
@@ -157,7 +150,8 @@ export const siteContentMs: SiteContent = {
       },
       {
         id: "faq5",
-        question: "Adakah anda menyediakan penyelenggaraan dan sokongan berterusan?",
+        question:
+          "Adakah anda menyediakan penyelenggaraan dan sokongan berterusan?",
         answer:
           "Ya, kami menawarkan pakej penyelenggaraan untuk semua projek web kami. Ini termasuk kemaskini keselamatan, pembaikan pepijat, kemaskini kandungan, dan pengoptimuman prestasi.",
       },
@@ -188,8 +182,10 @@ export const siteContentMs: SiteContent = {
   social: {
     label: "Ikuti kami",
     links: [
-      { label: "LinkedIn", href: "https://linkedin.com" },
-      { label: "Instagram", href: "https://instagram.com" },
+      {
+        label: "LinkedIn",
+        href: "https://www.linkedin.com/in/allan-andan",
+      },
     ],
   },
   seo: {
@@ -213,8 +209,7 @@ export const siteContentMs: SiteContent = {
     },
     contact: {
       title: "Hubungi",
-      description:
-        "Hubungi NETSA Digital Agency. Kami sedia membantu.",
+      description: "Hubungi NETSA Digital Agency. Kami sedia membantu.",
     },
   },
 };
