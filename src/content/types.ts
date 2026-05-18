@@ -16,6 +16,20 @@ export type PortfolioItem = {
   span?: "default" | "wide" | "tall";
 };
 
+export type Testimonial = {
+  id: string;
+  name: string;
+  role: string;
+  company: string;
+  quote: string;
+};
+
+export type FaqItem = {
+  id: string;
+  question: string;
+  answer: string;
+};
+
 export type SiteContent = {
   brand: { name: string; tagline: string };
   nav: {
@@ -42,9 +56,44 @@ export type SiteContent = {
     portfolioHref: string;
     avatarSrc?: string;
   };
+  testimonials: {
+    title: string;
+    subtitle: string;
+    items: Testimonial[];
+  };
+  contact: {
+    title: string;
+    subtitle: string;
+    formTitle: string;
+    nameLabel: string;
+    namePlaceholder: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    messageLabel: string;
+    messagePlaceholder: string;
+    submitLabel: string;
+    successMessage: string;
+    phone: string;
+    email: string;
+    address: string;
+    addressLabel: string;
+    phoneLabel: string;
+    emailContactLabel: string;
+    whatsappLabel: string;
+    whatsappNumber: string;
+  };
+  faq: {
+    title: string;
+    subtitle: string;
+    items: FaqItem[];
+  };
   footer: {
     title: string;
     columns: { title: string; lines: string[] }[];
+    companyDescription: string;
+    quickLinksTitle: string;
+    servicesTitle: string;
+    contactTitle: string;
   };
   social: { label: string; links: { label: string; href: string }[] };
   seo: { title: string; description: string };
@@ -53,5 +102,6 @@ export type SiteContent = {
     services: { title: string; description: string };
     portfolio: { title: string; description: string };
     about: { title: string; description: string };
+    contact: { title: string; description: string };
   };
 };

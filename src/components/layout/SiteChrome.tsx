@@ -1,7 +1,7 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Briefcase, Grid3X3, Home, Share2, User } from "lucide-react";
+import { Briefcase, Grid3X3, Home, Mail, Share2, User } from "lucide-react";
 import { useRef, useState, type ReactNode } from "react";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
@@ -16,6 +16,7 @@ import { Label } from "@/components/ui/label";
 import { ShimmerButton } from "@/components/ui/shimmer-button";
 import { useSiteEditor } from "@/components/editor/SiteEditorProvider";
 import { MiniFooter } from "@/components/layout/MiniFooter";
+import { WhatsAppButton } from "@/components/sections/WhatsAppButton";
 import { cn } from "@/lib/utils";
 import { useHydratedPathname } from "@/lib/use-hydrated-pathname";
 
@@ -24,6 +25,7 @@ const iconMap = {
   services: Briefcase,
   projects: Grid3X3,
   about: User,
+  contact: Mail,
 } as const;
 
 function navItemActive(pathname: string | null, href: string) {
@@ -147,6 +149,7 @@ export function SiteChrome({ children }: { children: ReactNode }) {
       <div className="relative flex min-w-0 flex-1 flex-col">
         <main className="flex-1">{children}</main>
         <MiniFooter />
+        <WhatsAppButton />
       </div>
 
       <Dialog open={unlockOpen} onOpenChange={setUnlockOpen}>

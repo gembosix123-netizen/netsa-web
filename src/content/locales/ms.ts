@@ -11,10 +11,11 @@ export const siteContentMs: SiteContent = {
       { id: "services", label: "Perkhidmatan", href: "/services" },
       { id: "projects", label: "Projek", href: "/portfolio" },
       { id: "about", label: "Tentang", href: "/about" },
+      { id: "contact", label: "Hubungi", href: "/contact" },
     ],
     portfolioLabel: "Portfolio",
-    ctaSidebar: "Jadikan Kehadiran Digital Anda",
-    ctaSidebarHref: "/about",
+    ctaSidebar: "Hubungi Kami",
+    ctaSidebarHref: "/contact",
   },
   hero: {
     headline: "KAMI BINA DIGITAL.",
@@ -50,14 +51,16 @@ export const siteContentMs: SiteContent = {
         id: "borneo",
         title: "Borneo Stay",
         tagline: "Platform tempahan",
-        description: "Placeholder — pengalaman tempahan peringkat pantai.",
+        description:
+          "Pengalaman tempahan pelancongan pantai untuk pelancongan Sabah.",
         span: "default",
       },
       {
         id: "agro",
         title: "AgroSmart",
         tagline: "Agri-SaaS",
-        description: "Placeholder — pemantauan ladang & langganan.",
+        description:
+          "Pemantauan ladang & alat langganan untuk pertanian pintar.",
         span: "tall",
       },
     ],
@@ -70,6 +73,95 @@ export const siteContentMs: SiteContent = {
     githubHref: "https://github.com",
     portfolioLabel: "Portfolio induk",
     portfolioHref: "https://example.com",
+  },
+  testimonials: {
+    title: "Apa kata pelanggan kami",
+    subtitle: "Dipercayai oleh perniagaan di seluruh Sabah dan seterusnya.",
+    items: [
+      {
+        id: "t1",
+        name: "Ahmad Razak",
+        role: "Pengarah",
+        company: "SAYS Enterprise",
+        quote:
+          "NETSA menyiapkan sistem jualan & audit kami tepat pada masanya dengan kualiti yang luar biasa. Perhatian mereka terhadap detail dan pemahaman keperluan perniagaan kami menjadikan keseluruhan proses lancar.",
+      },
+      {
+        id: "t2",
+        name: "Siti Nurhaliza",
+        role: "Setiausaha Agung",
+        company: "PUSH Sabah",
+        quote:
+          "Portal keahlian yang mereka bina untuk persatuan kami memang tepat seperti yang kami perlukan. Profesional, responsif, dan mudah diuruskan.",
+      },
+      {
+        id: "t3",
+        name: "David Lim",
+        role: "Ketua Pegawai Eksekutif",
+        company: "Borneo Stay",
+        quote:
+          "Kerja yang cemerlang pada platform tempahan kami. Reka bentuk moden dan pengalaman pengguna yang lancar telah meningkatkan kehadiran dalam talian kami dengan ketara.",
+      },
+    ],
+  },
+  contact: {
+    title: "Hubungi kami",
+    subtitle:
+      "Ada projek dalam fikiran? Kami ingin mendengar daripada anda. Hubungi kami dan mari cipta sesuatu yang hebat bersama.",
+    formTitle: "Hantar mesej kepada kami",
+    nameLabel: "Nama penuh",
+    namePlaceholder: "Nama anda",
+    emailLabel: "Emel",
+    emailPlaceholder: "anda@contoh.com",
+    messageLabel: "Mesej",
+    messagePlaceholder: "Ceritakan tentang projek anda...",
+    submitLabel: "Hantar Mesej",
+    successMessage:
+      "Terima kasih! Mesej anda telah dihantar. Kami akan menghubungi anda segera.",
+    phone: "+6088-123456",
+    email: "hello@netsa.my",
+    address: "Kota Kinabalu, Sabah, Malaysia",
+    addressLabel: "Pejabat kami",
+    phoneLabel: "Telefon",
+    emailContactLabel: "Emel",
+    whatsappLabel: "WhatsApp",
+    whatsappNumber: "60881234567",
+  },
+  faq: {
+    title: "Soalan lazim",
+    subtitle: "Semua yang anda perlu tahu tentang bekerja dengan kami.",
+    items: [
+      {
+        id: "faq1",
+        question: "Apakah perkhidmatan yang NETSA tawarkan?",
+        answer:
+          "Kami pakar dalam tiga bidang utama: pembangunan web (React, Next.js, TypeScript), reka bentuk grafik (identiti jenama, UI kit, collateral digital), dan percetakan digital (large format, pembungkusan, siri cetakan).",
+      },
+      {
+        id: "faq2",
+        question: "Berapa lama tempoh projek biasa?",
+        answer:
+          "Tempoh projek bergantung pada kerumitan. Laman web ringkas mengambil masa 2–4 minggu, manakala sistem perniagaan penuh mungkin mengambil masa 1–3 bulan. Kami akan berikan jadual terperinci semasa konsultasi awal.",
+      },
+      {
+        id: "faq3",
+        question: "Adakah anda menerima klien di luar Sabah?",
+        answer:
+          "Sudah tentu! Walaupun kami berpangkalan di Kota Kinabalu, Sabah, kami bekerja dengan klien di seluruh Malaysia dan antarabangsa. Semua komunikasi dan kerjasama boleh dilakukan secara dalam talian.",
+      },
+      {
+        id: "faq4",
+        question: "Bagaimana proses untuk memulakan projek?",
+        answer:
+          "Hubungi kami melalui borang hubungi atau WhatsApp. Kami akan jadualkan konsultasi percuma untuk membincangkan keperluan anda, kemudian berikan proposal dengan skop, jadual, dan harga.",
+      },
+      {
+        id: "faq5",
+        question: "Adakah anda menyediakan penyelenggaraan dan sokongan berterusan?",
+        answer:
+          "Ya, kami menawarkan pakej penyelenggaraan untuk semua projek web kami. Ini termasuk kemaskini keselamatan, pembaikan pepijat, kemaskini kandungan, dan pengoptimuman prestasi.",
+      },
+    ],
   },
   footer: {
     title: "Perkhidmatan teknikal",
@@ -87,6 +179,11 @@ export const siteContentMs: SiteContent = {
         lines: ["Large format", "Packaging", "Siri cetakan"],
       },
     ],
+    companyDescription:
+      "Agensi digital premium berpangkalan di Kota Kinabalu, Sabah — menyediakan pembangunan web, reka bentuk grafik & penyelesaian percetakan digital.",
+    quickLinksTitle: "Pautan pantas",
+    servicesTitle: "Perkhidmatan",
+    contactTitle: "Hubungi",
   },
   social: {
     label: "Ikuti kami",
@@ -113,6 +210,11 @@ export const siteContentMs: SiteContent = {
     about: {
       title: "Tentang",
       description: "Pengasas, GAIA, dan visi digital NETSA.",
+    },
+    contact: {
+      title: "Hubungi",
+      description:
+        "Hubungi NETSA Digital Agency. Kami sedia membantu.",
     },
   },
 };
